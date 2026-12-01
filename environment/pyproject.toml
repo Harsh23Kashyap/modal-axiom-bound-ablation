@@ -1,0 +1,14 @@
+[project]
+name = "axiom-synthesis-env"
+version = "0.0.1"
+requires-python = "==3.10.*"
+dependencies = [
+  "z3-solver==4.10.2.0",
+  "lark-parser==0.9.0",
+  "pysmt @ git+https://github.com/rod-lin/pysmt@051efe1c",
+  "pytest==8.3.3",
+  "setuptools==69.5.1",
+]
+
+[tool.uv]
+package = false

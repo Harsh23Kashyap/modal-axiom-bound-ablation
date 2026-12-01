@@ -1,0 +1,247 @@
+{
+ "validator": "validate/validate_ablation.py",
+ "inputs": {
+  "results/runs/control-bound4-seed0/results.pickle": "58caffd3a9cbfbea2c03f7252fcf02107dc08f3a34933ddded58e6d01b9242eb",
+  "results/runs/treatment-bound2-seed0/results.pickle": "f83edf0a047e21cc507949aa098dfc6d1cd9988d5b60e596f0cea122f2444657",
+  "results/runs/secondary-bound3-bound3-seed0/results.pickle": "b94a5a3be8978dfb89c1f8507c34ac018071c07c571e483d6b6f2f25d556a410",
+  "results/runs/rerun-control-bound4-seed1/results.pickle": "3f0fe91cdc60a58c862f63478838c8b2761c2bddf317bd0481ddfa40e5a62bd5",
+  "results/runs/rerun-treatment-bound2-seed1/results.pickle": "662e7247d48607fe517aac45cea929d1612a4d1617ab2882c6cf3e453bfed213",
+  "results/analysis-amend1.json": "3548d0890d2cba26ed477a74453dfec069f42db11fae116b1eca5ec63b9c5d00"
+ },
+ "passed": true,
+ "checks": [
+  {
+   "name": "cohort split: 14 cohort + 3 dev = 17 Table 2 logics, disjoint",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "control: no duplicate logics",
+   "ok": true,
+   "detail": "14"
+  },
+  {
+   "name": "control: logic set is the cohort",
+   "ok": true,
+   "detail": "missing []"
+  },
+  {
+   "name": "control: receipt bound/seed/timeout/logics match PROTOCOL",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "control: per-logic (complete, n_good) equal to claimed",
+   "ok": true,
+   "detail": "mismatch []"
+  },
+  {
+   "name": "control: per-logic result-type counts equal to claimed",
+   "ok": true,
+   "detail": "mismatch []"
+  },
+  {
+   "name": "treatment: no duplicate logics",
+   "ok": true,
+   "detail": "14"
+  },
+  {
+   "name": "treatment: logic set is the cohort",
+   "ok": true,
+   "detail": "missing []"
+  },
+  {
+   "name": "treatment: receipt bound/seed/timeout/logics match PROTOCOL",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "treatment: per-logic (complete, n_good) equal to claimed",
+   "ok": true,
+   "detail": "mismatch []"
+  },
+  {
+   "name": "treatment: per-logic result-type counts equal to claimed",
+   "ok": true,
+   "detail": "mismatch []"
+  },
+  {
+   "name": "secondary-bound3: no duplicate logics",
+   "ok": true,
+   "detail": "14"
+  },
+  {
+   "name": "secondary-bound3: logic set is the cohort",
+   "ok": true,
+   "detail": "missing []"
+  },
+  {
+   "name": "secondary-bound3: receipt bound/seed/timeout/logics match PROTOCOL",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "secondary-bound3: per-logic (complete, n_good) equal to claimed",
+   "ok": true,
+   "detail": "mismatch []"
+  },
+  {
+   "name": "secondary-bound3: per-logic result-type counts equal to claimed",
+   "ok": true,
+   "detail": "mismatch []"
+  },
+  {
+   "name": "rerun-control: no duplicate logics",
+   "ok": true,
+   "detail": "14"
+  },
+  {
+   "name": "rerun-control: logic set is the cohort",
+   "ok": true,
+   "detail": "missing []"
+  },
+  {
+   "name": "rerun-control: receipt bound/seed/timeout/logics match PROTOCOL",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "rerun-control: per-logic (complete, n_good) equal to claimed",
+   "ok": true,
+   "detail": "mismatch []"
+  },
+  {
+   "name": "rerun-control: per-logic result-type counts equal to claimed",
+   "ok": true,
+   "detail": "mismatch []"
+  },
+  {
+   "name": "rerun-treatment: no duplicate logics",
+   "ok": true,
+   "detail": "13"
+  },
+  {
+   "name": "rerun-treatment: logic set is the cohort",
+   "ok": true,
+   "detail": "missing ['D4']"
+  },
+  {
+   "name": "rerun-treatment: receipt bound/seed/timeout/logics match PROTOCOL",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "rerun-treatment: per-logic (complete, n_good) equal to claimed",
+   "ok": true,
+   "detail": "mismatch []"
+  },
+  {
+   "name": "rerun-treatment: per-logic result-type counts equal to claimed",
+   "ok": true,
+   "detail": "mismatch []"
+  },
+  {
+   "name": "primary endpoint recomputed equals claimed",
+   "ok": true,
+   "detail": "{\"lost\": [\"K45\", \"KB5\", \"M4\", \"M5\"], \"gained\": [\"D4\"], \"p_two_sided\": 0.375, \"mechanism_check\": false, \"verdict\": \"inconclusive\", \"complete_control\": 10, \"complete_treatment\": 7}"
+  },
+  {
+   "name": "bound 3 complete count equals claimed",
+   "ok": true,
+   "detail": "10"
+  },
+  {
+   "name": "rerun-control differences equal claimed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "rerun-treatment differences equal claimed",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "input sha256 unchanged during validation",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "protocol seal intact (results/freeze.json)",
+   "ok": true,
+   "detail": ""
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder: swap K45 and CONVERGENT labels in control raw records",
+   "rejected": true,
+   "failed_checks": [
+    "control: per-logic (complete, n_good) equal to claimed",
+    "control: per-logic result-type counts equal to claimed",
+    "primary endpoint recomputed equals claimed",
+    "rerun-control differences equal claimed"
+   ]
+  },
+  {
+   "name": "score change: treatment M4 GOOD count +1 (raw)",
+   "rejected": true,
+   "failed_checks": [
+    "treatment/M4: count identity",
+    "treatment: per-logic (complete, n_good) equal to claimed"
+   ]
+  },
+  {
+   "name": "score change: claimed p value set to 0.03125",
+   "rejected": true,
+   "failed_checks": [
+    "primary endpoint recomputed equals claimed"
+   ]
+  },
+  {
+   "name": "membership change: drop SYMMETRIC from control",
+   "rejected": true,
+   "failed_checks": [
+    "control: logic set is the cohort",
+    "control: per-logic (complete, n_good) equal to claimed",
+    "primary endpoint recomputed equals claimed",
+    "rerun-control differences equal claimed"
+   ]
+  },
+  {
+   "name": "membership change: empty claimed gained list",
+   "rejected": true,
+   "failed_checks": [
+    "primary endpoint recomputed equals claimed"
+   ]
+  },
+  {
+   "name": "label flip: treatment D4 complete -> false",
+   "rejected": true,
+   "failed_checks": [
+    "treatment: per-logic (complete, n_good) equal to claimed",
+    "primary endpoint recomputed equals claimed",
+    "rerun-treatment differences equal claimed"
+   ]
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": {
+   "lost": 4,
+   "gained": 1
+  },
+  "lost": [
+   "K45",
+   "KB5",
+   "M4",
+   "M5"
+  ],
+  "gained": [
+   "D4"
+  ],
+  "p_two_sided": 0.375,
+  "mechanism_check": false,
+  "verdict": "inconclusive",
+  "complete_control": 10,
+  "complete_treatment": 7
+ }
+}

@@ -1,0 +1,37 @@
+{
+ "missing_logics": {
+  "control": [],
+  "treatment": [],
+  "secondary-bound3": [],
+  "rerun-control": [],
+  "rerun-treatment": [
+   "D4"
+  ]
+ },
+ "primary": {
+  "lost": [
+   "K45",
+   "KB5",
+   "M4",
+   "M5"
+  ],
+  "gained": [
+   "D4"
+  ],
+  "p_two_sided": 0.375,
+  "mechanism_check": false,
+  "verdict": "inconclusive",
+  "complete_control": 10,
+  "complete_treatment": 7
+ },
+ "complete_bound3": 10,
+ "rerun_control_differs": [
+  "EUCLIDEAN",
+  "D45"
+ ],
+ "rerun_treatment_differs": [
+  "DENSE",
+  "D4",
+  "D5"
+ ]
+}

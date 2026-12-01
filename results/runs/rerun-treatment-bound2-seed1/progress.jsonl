@@ -1,0 +1,2 @@
+{"event": "start", "arm": "rerun-treatment", "bound": 2, "seed": 1}
+{"event": "end", "returncode": null, "timed_out": true, "seconds": 3599.972}

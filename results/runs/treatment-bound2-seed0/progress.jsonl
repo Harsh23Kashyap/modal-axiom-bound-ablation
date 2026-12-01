@@ -1,0 +1,2 @@
+{"event": "start", "arm": "treatment", "bound": 2, "seed": 0}
+{"event": "end", "returncode": 0, "timed_out": false, "seconds": 309.956}

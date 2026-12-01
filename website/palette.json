@@ -1,0 +1,22 @@
+{"pairs": [
+ {"name": "light ink on page", "fg": "#22202b", "bg": "#f6f5f9", "kind": "text"},
+ {"name": "light ink on sheet", "fg": "#22202b", "bg": "#ffffff", "kind": "text"},
+ {"name": "light muted on page", "fg": "#57536a", "bg": "#f6f5f9", "kind": "text"},
+ {"name": "light muted on sheet", "fg": "#57536a", "bg": "#ffffff", "kind": "text"},
+ {"name": "light violet label on page", "fg": "#5a3d99", "bg": "#f6f5f9", "kind": "text"},
+ {"name": "light violet label on sheet", "fg": "#5a3d99", "bg": "#ffffff", "kind": "text"},
+ {"name": "light ink on accent fill", "fg": "#22202b", "bg": "#a078e0", "kind": "text"},
+ {"name": "light accent fill against sheet", "fg": "#a078e0", "bg": "#ffffff", "kind": "ui"},
+ {"name": "light outline cell against sheet", "fg": "#7d7890", "bg": "#ffffff", "kind": "ui"},
+ {"name": "light focus ring on page", "fg": "#5a3d99", "bg": "#f6f5f9", "kind": "ui"},
+ {"name": "dark ink on page", "fg": "#ece9f3", "bg": "#17151d", "kind": "text"},
+ {"name": "dark ink on sheet", "fg": "#ece9f3", "bg": "#211e29", "kind": "text"},
+ {"name": "dark muted on sheet", "fg": "#aaa5b8", "bg": "#211e29", "kind": "text"},
+ {"name": "dark muted on page", "fg": "#aaa5b8", "bg": "#17151d", "kind": "text"},
+ {"name": "dark violet label on sheet", "fg": "#c4aef0", "bg": "#211e29", "kind": "text"},
+ {"name": "dark violet label on page", "fg": "#c4aef0", "bg": "#17151d", "kind": "text"},
+ {"name": "dark ink on accent fill", "fg": "#17151d", "bg": "#a078e0", "kind": "text"},
+ {"name": "dark accent fill against sheet", "fg": "#a078e0", "bg": "#211e29", "kind": "ui"},
+ {"name": "dark outline cell against sheet", "fg": "#8a849a", "bg": "#211e29", "kind": "ui"},
+ {"name": "dark focus ring on page", "fg": "#c4aef0", "bg": "#17151d", "kind": "ui"}
+]}

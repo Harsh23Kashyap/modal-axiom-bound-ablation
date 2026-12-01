@@ -1,0 +1,17 @@
+{
+  "base": "/",
+  "readySelector": "#app[data-ready]",
+  "retrySelector": "#retry",
+  "errorSelector": "#error",
+  "storageKeys": ["axiom-bench-prefs"],
+  "colorSchemes": ["light", "dark"],
+  "steps": [
+    {"name": "choose KB5", "actions": [{"click": "[data-logic=KB5]"}], "expect": [{"text": ["#sheet-title", "KB5"]}, {"text": ["#compare-result", "KB5: proof finished at bound 4, seed 0; no proof at bound 2, seed 0"]}]},
+    {"name": "compare bound 3", "actions": [{"select": ["#run-b", "secondary-bound3"]}], "expect": [{"text": ["#compare-result", "at bound 3, seed 0. Result: no change"]}]},
+    {"name": "open saved example", "actions": [{"click": "#open-saved"}], "expect": [{"text": ["#sheet-title", "K45"]}]},
+    {"name": "open methods", "actions": [{"click": "#methods summary"}], "expect": [{"visible": "#methods p"}]}
+  ],
+  "motion": {"reducedExpect": [{"hidden": "#play"}], "play": "#play", "pausedExpect": [{"text": ["#playstate", "paused"]}]},
+  "export": {"trigger": "#export", "checker": "python3 website/tools/check_export.py {file}"},
+  "minTabStops": 5
+}

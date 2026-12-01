@@ -1,0 +1,15 @@
+== control 2026-12-01T18:58:06+05:30
+{"arm": "control", "returncode": 0, "seconds": 354.318}
+exit 0 2026-12-01T19:04:01+05:30
+== treatment 2026-12-01T19:04:01+05:30
+{"arm": "treatment", "returncode": 0, "seconds": 309.956}
+exit 0 2026-12-01T19:09:11+05:30
+== secondary-bound3 2026-12-01T19:09:11+05:30
+{"arm": "secondary-bound3", "returncode": 0, "seconds": 322.064}
+exit 0 2026-12-01T19:14:34+05:30
+== rerun-control 2026-12-01T19:14:34+05:30
+{"arm": "rerun-control", "returncode": 0, "seconds": 331.17}
+exit 0 2026-12-01T19:20:05+05:30
+== rerun-treatment 2026-12-01T19:20:05+05:30
+{"arm": "rerun-treatment", "returncode": null, "seconds": 3599.972}
+exit 0 2026-12-01T20:20:06+05:30

@@ -1,0 +1,65 @@
+{"synthesize_rc": 0, "seconds": 18.562, "show_rc": 0}
+synthesizing for theory REFLEXIVE
+synthesizing for theory TRANSITIVE
+synthesizing for theory SERIAL
+◊⊤
+◊⊤
+((⊥ ∨ p) → ◊p)
+(◊◊p → ◊(⊥ ∨ p))
+checking completeness for REFLEXIVE
+synthesis for REFLEXIVE finished
+checking completeness for SERIAL
+synthesis for SERIAL finished
+checking completeness for TRANSITIVE
+synthesis for TRANSITIVE finished
+
+(M) & Reflexive & $\alpha \rightarrow \MDiam\alpha$ & $\MBox\alpha \rightarrow \alpha$ & 4.8 & 0.00 & 0.03 & 0.01 \\
+(4) & Transitive & $\MDiam\MDiam\alpha \rightarrow \MDiam\alpha$ & $\MBox\alpha \rightarrow \MBox\MBox\alpha$ & 9.2 & 0.00 & 0.02 & 0.03 \\
+(D) & Serial & $\MDiam\top$ & $\MBox\alpha \rightarrow \MDiam\alpha$ & 9.1 & 0.00 & 0.02 & 0.01 \\
+REFLEXIVE theory:
+  ◊p (i.e. ◊p): FormulaResultType.COUNTEREXAMPLE, synthesized at 0.07369100000000006s
+  ◊⊤ (i.e. ◊⊤): FormulaResultType.PRUNED, synthesized at 0.11326999999999998s
+  ((⊥ ∨ p) → ◊p) (i.e. (p → ◊p)): FormulaResultType.GOOD, synthesized at 0.286334s
+  (□□p ∨ ¬□p) (i.e. (□□p ∨ ¬□p)): FormulaResultType.COUNTEREXAMPLE, synthesized at 1.447851s
+  (◊□p → □◊p) (i.e. (◊□p → □◊p)): FormulaResultType.COUNTEREXAMPLE, synthesized at 2.1519060000000003s
+  completeness check: passed
+  completeness took: 0.01s
+  counterexample took: 0.0s
+  encoding took: 2.56s
+  pruning took: 0.03s
+  soundness took: 0.03s
+  synthesis took: 2.26s
+  synthesis-total took: 4.9s
+SERIAL theory:
+  ◊p (i.e. ◊p): FormulaResultType.COUNTEREXAMPLE, synthesized at 0.06603899999999996s
+  ◊⊤ (i.e. ◊⊤): FormulaResultType.GOOD, synthesized at 0.09992000000000001s
+  ((p ∧ p) → ◊p) (i.e. (p → ◊p)): FormulaResultType.COUNTEREXAMPLE, synthesized at 0.214681s
+  (□◊p ∨ (◊p ∨ (p → ⊥))) (i.e. (□◊p ∨ (◊p ∨ ¬p))): FormulaResultType.COUNTEREXAMPLE, synthesized at 1.808032s
+  (◊◊p ∨ (p → ◊p)) (i.e. (◊◊p ∨ (p → ◊p))): FormulaResultType.COUNTEREXAMPLE, synthesized at 2.4351849999999997s
+  (◊◊p ∨ (◊p → □p)) (i.e. (◊◊p ∨ (◊p → □p))): FormulaResultType.COUNTEREXAMPLE, synthesized at 3.802453s
+  (◊□p → □◊p) (i.e. (◊□p → □◊p)): FormulaResultType.COUNTEREXAMPLE, synthesized at 5.37126s
+  completeness check: passed
+  completeness took: 0.01s
+  counterexample took: 0.0s
+  encoding took: 4.74s
+  pruning took: 0.01s
+  soundness took: 0.02s
+  synthesis took: 4.39s
+  synthesis-total took: 9.2s
+TRANSITIVE theory:
+  ◊p (i.e. ◊p): FormulaResultType.COUNTEREXAMPLE, synthesized at 0.08103100000000002s
+  □p (i.e. □p): FormulaResultType.COUNTEREXAMPLE, synthesized at 0.09702700000000003s
+  □◊⊤ (i.e. □◊⊤): FormulaResultType.COUNTEREXAMPLE, synthesized at 0.33354199999999995s
+  ((◊p ∨ (p ∨ ⊥)) → (□p → (p ∨ ⊥))) (i.e. ((◊p ∨ p) → (□p → p))): FormulaResultType.COUNTEREXAMPLE, synthesized at 2.717689s
+  (◊◊p → ◊(⊥ ∨ p)) (i.e. (◊◊p → ◊p)): FormulaResultType.GOOD, synthesized at 3.521432s
+  ((◊p ∨ (p → ⊥)) ∨ □◊⊤) (i.e. ((◊p ∨ ¬p) ∨ □◊⊤)): FormulaResultType.COUNTEREXAMPLE, synthesized at 3.712918s
+  ((◊p → □p) ∨ ◊◊p) (i.e. ((◊p → □p) ∨ ◊◊p)): FormulaResultType.COUNTEREXAMPLE, synthesized at 5.016614s
+  completeness check: passed
+  completeness took: 0.03s
+  counterexample took: 0.0s
+  encoding took: 4.51s
+  pruning took: 0.02s
+  soundness took: 0.02s
+  synthesis took: 4.69s
+  synthesis-total took: 9.27s
+

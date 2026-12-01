@@ -1,0 +1,74 @@
+synthesizing for theory SYMMETRIC
+synthesizing for theory EUCLIDEAN
+synthesizing for theory FUNCTIONAL
+synthesizing for theory SHIFT-REFLEXIVE
+synthesizing for theory DENSE
+□◊⊤
+□◊⊤
+synthesizing for theory CONVERGENT
+synthesizing for theory KB5
+synthesizing for theory K45
+(◊p → □p)
+synthesizing for theory D4
+synthesizing for theory D5
+□◊⊤
+synthesizing for theory D45
+synthesizing for theory DB
+◊⊤
+◊⊤
+synthesizing for theory M5
+synthesizing for theory M4
+◊⊤
+◊⊤
+◊⊤
+◊⊤
+□◊⊤
+□◊⊤
+((⊤ → p) → ◊p)
+□◊⊤
+(◊p ∨ ¬p)
+(((p → ⊥) ∧ (⊤ ∨ ⊥)) ∨ □◊p)
+(□□p → (¬⊥ ∧ □p))
+((¬⊥ ∧ ◊p) → □◊p)
+((◊p → (⊥ ∧ ⊥)) ∨ □◊p)
+□(◊p ∨ ¬p)
+(((p ∨ p) ∧ ¬⊥) → □◊p)
+((◊p ∧ (p ∨ ⊤)) ∨ (¬p ∨ □p))
+checking completeness for M4
+(□□p ∨ ¬□p)
+synthesis for M4 finished
+(((⊥ → ⊥) ∧ (p ∨ ⊥)) → □◊p)
+((□p → (⊤ ∧ p)) ∨ □◊p)
+(((p → p) → ¬p) ∨ □◊p)
+checking completeness for M5
+checking completeness for D5
+(◊◊p ∨ ¬◊p)
+synthesis for D5 finished
+checking completeness for D45
+(◊(⊥ ∨ p) → ◊◊p)
+(◊□p → ((⊤ ∧ ⊤) ∧ □p))
+checking completeness for KB5
+□(◊p ∨ ¬p)
+checking completeness for DB
+checking completeness for D4
+synthesis for DB finished
+□(◊p ∨ ¬p)
+((◊p → ¬p) ∨ □◊p)
+checking completeness for K45
+checking completeness for EUCLIDEAN
+checking completeness for SYMMETRIC
+synthesis for SYMMETRIC finished
+checking completeness for SHIFT-REFLEXIVE
+synthesis for SHIFT-REFLEXIVE finished
+checking completeness for DENSE
+checking completeness for FUNCTIONAL
+synthesis for DENSE finished
+synthesis for FUNCTIONAL finished
+checking completeness for CONVERGENT
+synthesis for CONVERGENT finished
+synthesis for D4 finished
+synthesis for KB5 finished
+synthesis for M5 finished
+synthesis for D45 finished
+synthesis for K45 finished
+synthesis for EUCLIDEAN finished

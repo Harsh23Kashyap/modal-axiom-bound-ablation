@@ -1,0 +1,1122 @@
+{
+ "arms": {
+  "control": {
+   "M5": [
+    true,
+    3
+   ],
+   "M4": [
+    true,
+    2
+   ],
+   "KB5": [
+    true,
+    2
+   ],
+   "K45": [
+    true,
+    2
+   ],
+   "SYMMETRIC": [
+    true,
+    1
+   ],
+   "SHIFT-REFLEXIVE": [
+    true,
+    1
+   ],
+   "DENSE": [
+    true,
+    1
+   ],
+   "DB": [
+    true,
+    2
+   ],
+   "D5": [
+    true,
+    2
+   ],
+   "FUNCTIONAL": [
+    true,
+    1
+   ],
+   "CONVERGENT": [
+    false,
+    1
+   ],
+   "D4": [
+    false,
+    2
+   ],
+   "D45": [
+    false,
+    2
+   ],
+   "EUCLIDEAN": [
+    false,
+    1
+   ]
+  },
+  "treatment": {
+   "M4": [
+    false,
+    1
+   ],
+   "D5": [
+    true,
+    2
+   ],
+   "DB": [
+    true,
+    2
+   ],
+   "SYMMETRIC": [
+    true,
+    1
+   ],
+   "FUNCTIONAL": [
+    true,
+    1
+   ],
+   "SHIFT-REFLEXIVE": [
+    true,
+    1
+   ],
+   "DENSE": [
+    true,
+    1
+   ],
+   "CONVERGENT": [
+    false,
+    1
+   ],
+   "D4": [
+    true,
+    2
+   ],
+   "KB5": [
+    false,
+    2
+   ],
+   "M5": [
+    false,
+    2
+   ],
+   "D45": [
+    false,
+    2
+   ],
+   "K45": [
+    false,
+    1
+   ],
+   "EUCLIDEAN": [
+    false,
+    2
+   ]
+  },
+  "secondary-bound3": {
+   "M5": [
+    true,
+    2
+   ],
+   "KB5": [
+    true,
+    2
+   ],
+   "M4": [
+    true,
+    2
+   ],
+   "D5": [
+    true,
+    2
+   ],
+   "D4": [
+    true,
+    2
+   ],
+   "DB": [
+    true,
+    2
+   ],
+   "DENSE": [
+    true,
+    1
+   ],
+   "FUNCTIONAL": [
+    true,
+    1
+   ],
+   "SYMMETRIC": [
+    true,
+    1
+   ],
+   "SHIFT-REFLEXIVE": [
+    true,
+    1
+   ],
+   "D45": [
+    false,
+    3
+   ],
+   "K45": [
+    false,
+    2
+   ],
+   "CONVERGENT": [
+    false,
+    1
+   ],
+   "EUCLIDEAN": [
+    false,
+    1
+   ]
+  },
+  "rerun-control": {
+   "M5": [
+    true,
+    2
+   ],
+   "KB5": [
+    true,
+    2
+   ],
+   "K45": [
+    true,
+    2
+   ],
+   "EUCLIDEAN": [
+    true,
+    1
+   ],
+   "M4": [
+    true,
+    2
+   ],
+   "SYMMETRIC": [
+    true,
+    1
+   ],
+   "DENSE": [
+    true,
+    1
+   ],
+   "SHIFT-REFLEXIVE": [
+    true,
+    1
+   ],
+   "D45": [
+    true,
+    3
+   ],
+   "DB": [
+    true,
+    2
+   ],
+   "D5": [
+    true,
+    2
+   ],
+   "FUNCTIONAL": [
+    true,
+    1
+   ],
+   "CONVERGENT": [
+    false,
+    1
+   ],
+   "D4": [
+    false,
+    2
+   ]
+  },
+  "rerun-treatment": {
+   "M4": [
+    false,
+    1
+   ],
+   "SYMMETRIC": [
+    true,
+    1
+   ],
+   "SHIFT-REFLEXIVE": [
+    true,
+    1
+   ],
+   "CONVERGENT": [
+    false,
+    1
+   ],
+   "DB": [
+    true,
+    2
+   ],
+   "FUNCTIONAL": [
+    true,
+    1
+   ],
+   "DENSE": [
+    false,
+    1
+   ],
+   "M5": [
+    false,
+    2
+   ],
+   "D45": [
+    false,
+    2
+   ],
+   "KB5": [
+    false,
+    2
+   ],
+   "EUCLIDEAN": [
+    false,
+    1
+   ],
+   "K45": [
+    false,
+    1
+   ],
+   "D5": [
+    false,
+    2
+   ]
+  }
+ },
+ "missing_logics": {
+  "control": [],
+  "treatment": [],
+  "secondary-bound3": [],
+  "rerun-control": [],
+  "rerun-treatment": [
+   "D4"
+  ]
+ },
+ "detail": {
+  "control": {
+   "M5": {
+    "complete": true,
+    "good_axioms": [
+     "(\u25cap \u2228 \u00acp)",
+     "((\u25a1\u22a4 \u2227 (p \u2192 \u22a5)) \u2228 \u25a1\u25cap)",
+     "(\u25ca\u25cap \u2192 (\u25a1p \u2228 \u25cap))"
+    ],
+    "result_counts": {
+     "COUNTEREXAMPLE": 1,
+     "GOOD": 3,
+     "PRUNED": 1
+    }
+   },
+   "M4": {
+    "complete": true,
+    "good_axioms": [
+     "((p \u2192 \u22a5) \u2228 \u25cap)",
+     "(\u25ca\u25cap \u2192 ((\u22a5 \u2228 \u22a4) \u2227 \u25cap))"
+    ],
+    "result_counts": {
+     "COUNTEREXAMPLE": 3,
+     "GOOD": 2,
+     "PRUNED": 1
+    }
+   },
+   "KB5": {
+    "complete": true,
+    "good_axioms": [
+     "(\u00ac(p \u2192 \u22a5) \u2192 \u25a1\u25cap)",
+     "((\u25cap \u2227 (\u22a5 \u2228 \u22a4)) \u2192 \u25a1\u25cap)"
+    ],
+    "result_counts": {
+     "COUNTEREXAMPLE": 2,
+     "GOOD": 2,
+     "PRUNED": 1
+    }
+   },
+   "K45": {
+    "complete": true,
+    "good_axioms": [
+     "(\u25a1\u25cap \u2228 \u25a1\u00acp)",
+     "(\u25a1\u25a1p \u2228 \u00ac\u25a1p)"
+    ],
+    "result_counts": {
+     "COUNTEREXAMPLE": 2,
+     "GOOD": 2,
+     "PRUNED": 2
+    }
+   },
+   "SYMMETRIC": {
+    "complete": true,
+    "good_axioms": [
+     "(\u25a1\u25cap \u2228 \u00acp)"
+    ],
+    "result_counts": {
+     "COUNTEREXAMPLE": 5,
+     "GOOD": 1,
+     "PRUNED": 1
+    }
+   },
+   "SHIFT-REFLEXIVE": {
+    "complete": true,
+    "good_axioms": [
+     "\u25a1(p \u2192 \u25cap)"
+    ],
+    "result_counts": {
+     "COUNTEREXAMPLE": 5,
+     "GOOD": 1,
+     "PRUNED": 3
+    }
+   },
+   "DENSE": {
+    "complete": true,
+    "good_axioms": [
+     "(\u25a1\u25a1p \u2192 (\u25a1p \u2228 (p \u2192 \u22a5)))"
+    ],
+    "result_counts": {
+     "COUNTEREXAMPLE": 4,
+     "GOOD": 1,
+     "PRUNED": 1
+    }
+   },
+   "DB": {
+    "complete": true,
+    "good_axioms": [
+     "\u25ca\u22a4",
+     "(\u25a1\u25cap \u2228 \u00ac(p \u2227 p))"
+    ],
+    "result_counts": {
+     "COUNTEREXAMPLE": 2,
+     "GOOD": 2
+    }
+   },
+   "D5": {
+    "complete": true,
+    "good_axioms": [
+     "\u25ca\u22a4",
+     "((\u25cap \u2227 (\u22a5 \u2228 \u22a4)) \u2192 \u25a1\u25cap)"
+    ],
+    "result_counts": {
+     "COUNTEREXAMPLE": 3,
+     "GOOD": 2
+    }
+   },
+   "FUNCTIONAL": {
+    "complete": true,
+    "good_axioms": [
+     "(\u25cap \u2192 \u25a1p)"
+    ],
+    "result_counts": {
+     "COUNTEREXAMPLE": 4,
+     "GOOD": 1
+    }
+   },
+   "CONVERGENT": {
+    "complete": false,
+    "good_axioms": [
+     "(\u25ca\u25a1p \u2192 \u25a1\u25cap)"
+    ],
+    "result_counts": {
+     "COUNTEREXAMPLE": 3,
+     "GOOD": 1,
+     "PRUNED": 1
+    }
+   },
+   "D4": {
+    "complete": false,
+    "good_axioms": [
+     "((\u25a1p \u2192 (\u22a4 \u2192 \u22a5)) \u2228 \u25ca\u25a1p)",
+     "(((p \u2228 \u22a4) \u2192 \u25a1p) \u2192 \u25a1\u25a1p)"
+    ],
+    "result_counts": {
+     "COUNTEREXAMPLE": 5,
+     "GOOD": 2,
+     "PRUNED": 2
+    }
+   },
+   "D45": {
+    "complete": false,
+    "good_axioms": [
+     "\u25ca((\u22a4 \u2192 p) \u2192 \u25a1p)",
+     "(\u25ca\u25a1p \u2192 (\u25cap \u2192 \u25a1p))"
+    ],
+    "result_counts": {
+     "COUNTEREXAMPLE": 2,
+     "GOOD": 2,
+     "PRUNED": 3
+    }
+   },
+   "EUCLIDEAN": {
+    "complete": false,
+    "good_axioms": [
+     "(\u25ca\u25a1p \u2192 (\u25a1p \u2227 (\u22a5 \u2228 \u22a4)))"
+    ],
+    "result_counts": {
+     "COUNTEREXAMPLE": 3,
+     "GOOD": 1,
+     "PRUNED": 3
+    }
+   }
+  },
+  "treatment": {
+   "M4": {
+    "complete": false,
+    "good_axioms": [
+     "((\u22a4 \u2192 p) \u2192 \u25cap)"
+    ],
+    "result_counts": {
+     "COUNTEREXAMPLE": 2,
+     "GOOD": 1,
+     "PRUNED": 1
+    }
+   },
+   "D5": {
+    "complete": true,
+    "good_axioms": [
+     "\u25ca\u22a4",
+     "((\u00ac\u22a5 \u2227 \u25cap) \u2192 \u25a1\u25cap)"
+    ],
+    "result_counts": {
+     "COUNTEREXAMPLE": 2,
+     "GOOD": 2,
+     "PRUNED": 1
+    }
+   },
+   "DB": {
+    "complete": true,
+    "good_axioms": [
+     "\u25ca\u22a4",
+     "(((p \u2192 \u22a5) \u2227 (\u22a4 \u2228 \u22a5)) \u2228 \u25a1\u25cap)"
+    ],
+    "result_counts": {
+     "COUNTEREXAMPLE": 3,
+     "GOOD": 2
+    }
+   },
+   "SYMMETRIC": {
+    "complete": true,
+    "good_axioms": [
+     "(((p \u2192 p) \u2192 \u00acp) \u2228 \u25a1\u25cap)"
+    ],
+    "result_counts": {
+     "COUNTEREXAMPLE": 5,
+     "GOOD": 1,
+     "PRUNED": 1
+    }
+   },
+   "FUNCTIONAL": {
+    "complete": true,
+    "good_axioms": [
+     "(\u25cap \u2192 \u25a1p)"
+    ],
+    "result_counts": {
+     "COUNTEREXAMPLE": 5,
+     "GOOD": 1
+    }
+   },
+   "SHIFT-REFLEXIVE": {
+    "complete": true,
+    "good_axioms": [
+     "\u25a1(\u25cap \u2228 \u00acp)"
+    ],
+    "result_counts": {
+     "COUNTEREXAMPLE": 4,
+     "GOOD": 1,
+     "PRUNED": 2,
+     "UNSOUND": 9
+    }
+   },
+   "DENSE": {
+    "complete": true,
+    "good_axioms": [
+     "(\u25ca(\u22a5 \u2228 p) \u2192 \u25ca\u25cap)"
+    ],
+    "result_counts": {
+     "COUNTEREXAMPLE": 5,
+     "GOOD": 1
+    }
+   },
+   "CONVERGENT": {
+    "complete": false,
+    "good_axioms": [
+     "\u25a1\u25ca\u22a4"
+    ],
+    "result_counts": {
+     "COUNTEREXAMPLE": 6,
+     "GOOD": 1
+    }
+   },
+   "D4": {
+    "complete": true,
+    "good_axioms": [
+     "\u25ca\u22a4",
+     "(\u25a1\u25a1p \u2228 \u00ac\u25a1p)"
+    ],
+    "result_counts": {
+     "COUNTEREXAMPLE": 3,
+     "GOOD": 2
+    }
+   },
+   "KB5": {
+    "complete": false,
+    "good_axioms": [
+     "((\u25cap \u2227 (p \u2228 \u22a4)) \u2228 (\u00acp \u2228 \u25a1p))",
+     "(((\u22a5 \u2192 \u22a5) \u2227 (p \u2228 \u22a5)) \u2192 \u25a1\u25cap)"
+    ],
+    "result_counts": {
+     "COUNTEREXAMPLE": 3,
+     "GOOD": 2,
+     "PRUNED": 2
+    }
+   },
+   "M5": {
+    "complete": false,
+    "good_axioms": [
+     "(\u25cap \u2228 \u00acp)",
+     "(((p \u2228 p) \u2227 \u00ac\u22a5) \u2192 \u25a1\u25cap)"
+    ],
+    "result_counts": {
+     "COUNTEREXAMPLE": 2,
+     "GOOD": 2,
+     "PRUNED": 1
+    }
+   },
+   "D45": {
+    "complete": false,
+    "good_axioms": [
+     "\u25ca\u22a4",
+     "((\u25cap \u2192 (\u22a5 \u2227 \u22a5)) \u2228 \u25a1\u25cap)"
+    ],
+    "result_counts": {
+     "COUNTEREXAMPLE": 2,
+     "GOOD": 2
+    }
+   },
+   "K45": {
+    "complete": false,
+    "good_axioms": [
+     "(\u25ca\u25a1p \u2192 ((\u22a4 \u2227 \u22a4) \u2227 \u25a1p))"
+    ],
+    "result_counts": {
+     "COUNTEREXAMPLE": 4,
+     "GOOD": 1,
+     "PRUNED": 1
+    }
+   },
+   "EUCLIDEAN": {
+    "complete": false,
+    "good_axioms": [
+     "\u25a1(\u25cap \u2228 \u00acp)",
+     "((\u25cap \u2192 \u00acp) \u2228 \u25a1\u25cap)"
+    ],
+    "result_counts": {
+     "COUNTEREXAMPLE": 4,
+     "GOOD": 2,
+     "PRUNED": 2,
+     "UNSOUND": 15
+    }
+   }
+  },
+  "secondary-bound3": {
+   "M5": {
+    "complete": true,
+    "good_axioms": [
+     "((p \u2228 \u22a5) \u2192 \u25cap)",
+     "(\u25a1\u25cap \u2228 (\u25cap \u2192 (p \u2227 \u22a5)))"
+    ],
+    "result_counts": {
+     "COUNTEREXAMPLE": 1,
+     "GOOD": 2,
+     "PRUNED": 2
+    }
+   },
+   "KB5": {
+    "complete": true,
+    "good_axioms": [
+     "((\u00acp \u2228 \u25ca\u22a5) \u2228 \u25a1\u25cap)",
+     "((\u25cap \u2227 \u25a1p) \u2192 \u25a1\u25a1p)"
+    ],
+    "result_counts": {
+     "COUNTEREXAMPLE": 2,
+     "GOOD": 2,
+     "PRUNED": 2
+    }
+   },
+   "M4": {
+    "complete": true,
+    "good_axioms": [
+     "(\u00acp \u2228 \u25cap)",
+     "(\u25ca\u25cap \u2192 (\u25ca\u22a4 \u2192 \u25cap))"
+    ],
+    "result_counts": {
+     "COUNTEREXAMPLE": 3,
+     "GOOD": 2,
+     "PRUNED": 1
+    }
+   },
+   "D5": {
+    "complete": true,
+    "good_axioms": [
+     "\u25ca\u22a4",
+     "(((p \u2192 p) \u2227 \u25cap) \u2192 \u25a1\u25cap)"
+    ],
+    "result_counts": {
+     "COUNTEREXAMPLE": 2,
+     "GOOD": 2,
+     "PRUNED": 1
+    }
+   },
+   "D4": {
+    "complete": true,
+    "good_axioms": [
+     "((p \u2227 \u25a1p) \u2192 \u25ca\u25a1p)",
+     "(\u25a1\u25a1p \u2228 \u25ca\u00acp)"
+    ],
+    "result_counts": {
+     "COUNTEREXAMPLE": 4,
+     "GOOD": 2,
+     "PRUNED": 3
+    }
+   },
+   "DB": {
+    "complete": true,
+    "good_axioms": [
+     "\u25ca\u22a4",
+     "((\u00acp \u2228 (\u22a5 \u2228 \u22a5)) \u2228 \u25a1\u25cap)"
+    ],
+    "result_counts": {
+     "COUNTEREXAMPLE": 5,
+     "GOOD": 2
+    }
+   },
+   "DENSE": {
+    "complete": true,
+    "good_axioms": [
+     "(\u25a1\u25a1p \u2192 (\u25a1p \u2227 \u00ac\u22a5))"
+    ],
+    "result_counts": {
+     "COUNTEREXAMPLE": 5,
+     "GOOD": 1
+    }
+   },
+   "FUNCTIONAL": {
+    "complete": true,
+    "good_axioms": [
+     "(\u25cap \u2192 \u25a1p)"
+    ],
+    "result_counts": {
+     "COUNTEREXAMPLE": 3,
+     "GOOD": 1
+    }
+   },
+   "SYMMETRIC": {
+    "complete": true,
+    "good_axioms": [
+     "(\u25a1\u25cap \u2228 ((p \u2192 \u22a5) \u2227 (\u22a5 \u2228 \u22a4)))"
+    ],
+    "result_counts": {
+     "COUNTEREXAMPLE": 3,
+     "GOOD": 1,
+     "PRUNED": 2
+    }
+   },
+   "SHIFT-REFLEXIVE": {
+    "complete": true,
+    "good_axioms": [
+     "\u25a1((p \u2192 \u22a5) \u2228 \u25cap)"
+    ],
+    "result_counts": {
+     "COUNTEREXAMPLE": 6,
+     "GOOD": 1,
+     "PRUNED": 3
+    }
+   },
+   "D45": {
+    "complete": false,
+    "good_axioms": [
+     "\u25ca\u22a4",
+     "(\u25ca\u25cap \u2192 (\u25cap \u2228 \u00acp))",
+     "(\u25ca\u25a1p \u2192 ((\u22a5 \u2192 \u22a5) \u2227 \u25a1p))"
+    ],
+    "result_counts": {
+     "COUNTEREXAMPLE": 2,
+     "GOOD": 3,
+     "PRUNED": 1
+    }
+   },
+   "K45": {
+    "complete": false,
+    "good_axioms": [
+     "((\u25a1p \u2227 \u25cap) \u2192 \u25ca\u25a1p)",
+     "(\u25ca\u25a1p \u2192 (\u25a1p \u2228 \u22a5))"
+    ],
+    "result_counts": {
+     "COUNTEREXAMPLE": 3,
+     "GOOD": 2,
+     "PRUNED": 4
+    }
+   },
+   "CONVERGENT": {
+    "complete": false,
+    "good_axioms": [
+     "(\u25ca\u25a1p \u2192 \u25a1\u25cap)"
+    ],
+    "result_counts": {
+     "COUNTEREXAMPLE": 5,
+     "GOOD": 1,
+     "PRUNED": 1
+    }
+   },
+   "EUCLIDEAN": {
+    "complete": false,
+    "good_axioms": [
+     "(\u25ca\u25a1p \u2192 (\u25a1p \u2227 (\u22a5 \u2192 \u22a5)))"
+    ],
+    "result_counts": {
+     "COUNTEREXAMPLE": 4,
+     "GOOD": 1,
+     "PRUNED": 4
+    }
+   }
+  },
+  "rerun-control": {
+   "M5": {
+    "complete": true,
+    "good_axioms": [
+     "(\u25cap \u2228 \u00acp)",
+     "(\u25ca(\u22a4 \u2227 p) \u2192 \u25a1\u25cap)"
+    ],
+    "result_counts": {
+     "COUNTEREXAMPLE": 1,
+     "GOOD": 2,
+     "PRUNED": 1
+    }
+   },
+   "KB5": {
+    "complete": true,
+    "good_axioms": [
+     "(\u25ca\u25cap \u2192 (\u25ca\u22a4 \u2227 \u25cap))",
+     "(((p \u2192 \u22a5) \u2227 (p \u2192 \u22a4)) \u2228 \u25a1\u25cap)"
+    ],
+    "result_counts": {
+     "COUNTEREXAMPLE": 2,
+     "GOOD": 2,
+     "PRUNED": 2
+    }
+   },
+   "K45": {
+    "complete": true,
+    "good_axioms": [
+     "((\u25a1\u22a4 \u2192 \u25cap) \u2192 \u25a1\u25cap)",
+     "(\u25ca\u25cap \u2192 \u25cap)"
+    ],
+    "result_counts": {
+     "COUNTEREXAMPLE": 2,
+     "GOOD": 2,
+     "PRUNED": 2
+    }
+   },
+   "EUCLIDEAN": {
+    "complete": true,
+    "good_axioms": [
+     "(\u25a1\u25cap \u2228 \u25a1\u00acp)"
+    ],
+    "result_counts": {
+     "COUNTEREXAMPLE": 3,
+     "GOOD": 1,
+     "PRUNED": 1
+    }
+   },
+   "M4": {
+    "complete": true,
+    "good_axioms": [
+     "(p \u2192 \u25cap)",
+     "(\u25a1\u25a1p \u2228 (\u25a1p \u2192 (\u22a5 \u2227 \u22a4)))"
+    ],
+    "result_counts": {
+     "COUNTEREXAMPLE": 3,
+     "GOOD": 2,
+     "PRUNED": 1
+    }
+   },
+   "SYMMETRIC": {
+    "complete": true,
+    "good_axioms": [
+     "(\u25ca\u25a1p \u2192 ((\u22a4 \u2192 p) \u2228 \u25a1\u22a5))"
+    ],
+    "result_counts": {
+     "COUNTEREXAMPLE": 4,
+     "GOOD": 1,
+     "PRUNED": 2
+    }
+   },
+   "DENSE": {
+    "complete": true,
+    "good_axioms": [
+     "(((\u22a5 \u2228 \u22a4) \u2227 \u25cap) \u2192 \u25ca\u25cap)"
+    ],
+    "result_counts": {
+     "COUNTEREXAMPLE": 4,
+     "GOOD": 1,
+     "PRUNED": 3
+    }
+   },
+   "SHIFT-REFLEXIVE": {
+    "complete": true,
+    "good_axioms": [
+     "\u25a1(\u25a1p \u2192 (p \u2227 p))"
+    ],
+    "result_counts": {
+     "COUNTEREXAMPLE": 5,
+     "GOOD": 1,
+     "PRUNED": 3
+    }
+   },
+   "D45": {
+    "complete": true,
+    "good_axioms": [
+     "\u25ca\u22a4",
+     "(\u25ca\u25cap \u2192 ((\u22a5 \u2227 p) \u2228 \u25cap))",
+     "(\u00ac\u25cap \u2228 \u25a1\u25cap)"
+    ],
+    "result_counts": {
+     "COUNTEREXAMPLE": 2,
+     "GOOD": 3,
+     "PRUNED": 2
+    }
+   },
+   "DB": {
+    "complete": true,
+    "good_axioms": [
+     "((p \u2192 \u00acp) \u2228 \u25ca\u25cap)",
+     "(\u25a1\u25cap \u2228 ((p \u2228 \u22a4) \u2227 \u00acp))"
+    ],
+    "result_counts": {
+     "COUNTEREXAMPLE": 2,
+     "GOOD": 2,
+     "PRUNED": 2
+    }
+   },
+   "D5": {
+    "complete": true,
+    "good_axioms": [
+     "(\u25ca\u00acp \u2228 \u25ca\u25cap)",
+     "(\u00ac\u25cap \u2228 \u25a1\u25cap)"
+    ],
+    "result_counts": {
+     "COUNTEREXAMPLE": 3,
+     "GOOD": 2,
+     "PRUNED": 3
+    }
+   },
+   "FUNCTIONAL": {
+    "complete": true,
+    "good_axioms": [
+     "(\u25cap \u2192 \u25a1p)"
+    ],
+    "result_counts": {
+     "COUNTEREXAMPLE": 4,
+     "GOOD": 1
+    }
+   },
+   "CONVERGENT": {
+    "complete": false,
+    "good_axioms": [
+     "(\u25ca\u25a1p \u2192 \u25a1\u25cap)"
+    ],
+    "result_counts": {
+     "COUNTEREXAMPLE": 4,
+     "GOOD": 1,
+     "PRUNED": 1
+    }
+   },
+   "D4": {
+    "complete": false,
+    "good_axioms": [
+     "(\u25a1\u25cap \u2192 ((\u22a5 \u2192 p) \u2192 \u25cap))",
+     "(\u25a1\u25a1p \u2228 \u25ca\u00acp)"
+    ],
+    "result_counts": {
+     "COUNTEREXAMPLE": 4,
+     "GOOD": 2,
+     "PRUNED": 1
+    }
+   }
+  },
+  "rerun-treatment": {
+   "M4": {
+    "complete": false,
+    "good_axioms": [
+     "(\u25cap \u2228 (p \u2192 \u22a5))"
+    ],
+    "result_counts": {
+     "COUNTEREXAMPLE": 2,
+     "GOOD": 1,
+     "PRUNED": 1
+    }
+   },
+   "SYMMETRIC": {
+    "complete": true,
+    "good_axioms": [
+     "(\u25a1\u25cap \u2228 (\u00ac\u22a4 \u2228 \u00acp))"
+    ],
+    "result_counts": {
+     "COUNTEREXAMPLE": 4,
+     "GOOD": 1,
+     "PRUNED": 1
+    }
+   },
+   "SHIFT-REFLEXIVE": {
+    "complete": true,
+    "good_axioms": [
+     "\u25a1((p \u2192 \u22a5) \u2228 \u25cap)"
+    ],
+    "result_counts": {
+     "COUNTEREXAMPLE": 4,
+     "GOOD": 1,
+     "PRUNED": 1
+    }
+   },
+   "CONVERGENT": {
+    "complete": false,
+    "good_axioms": [
+     "\u25a1\u25ca\u22a4"
+    ],
+    "result_counts": {
+     "COUNTEREXAMPLE": 4,
+     "GOOD": 1
+    }
+   },
+   "DB": {
+    "complete": true,
+    "good_axioms": [
+     "\u25ca\u22a4",
+     "(\u25ca\u25a1p \u2192 \u00ac(p \u2192 \u22a5))"
+    ],
+    "result_counts": {
+     "COUNTEREXAMPLE": 3,
+     "GOOD": 2
+    }
+   },
+   "FUNCTIONAL": {
+    "complete": true,
+    "good_axioms": [
+     "(\u25cap \u2192 \u25a1p)"
+    ],
+    "result_counts": {
+     "COUNTEREXAMPLE": 4,
+     "GOOD": 1
+    }
+   },
+   "DENSE": {
+    "complete": false,
+    "good_axioms": [
+     "(\u25a1\u25a1p \u2192 (\u25ca\u22a4 \u2192 \u25cap))"
+    ],
+    "result_counts": {
+     "COUNTEREXAMPLE": 5,
+     "GOOD": 1,
+     "PRUNED": 1
+    }
+   },
+   "M5": {
+    "complete": false,
+    "good_axioms": [
+     "((p \u2227 p) \u2192 \u25cap)",
+     "(\u00ac(\u22a4 \u2192 p) \u2228 \u25a1\u25cap)"
+    ],
+    "result_counts": {
+     "COUNTEREXAMPLE": 1,
+     "GOOD": 2,
+     "PRUNED": 1
+    }
+   },
+   "D45": {
+    "complete": false,
+    "good_axioms": [
+     "\u25ca\u22a4",
+     "(\u25a1\u25cap \u2228 \u25a1(p \u2192 \u22a5))"
+    ],
+    "result_counts": {
+     "COUNTEREXAMPLE": 2,
+     "GOOD": 2,
+     "PRUNED": 1
+    }
+   },
+   "KB5": {
+    "complete": false,
+    "good_axioms": [
+     "(\u25a1(\u22a5 \u2227 p) \u2228 (\u00acp \u2228 \u25cap))",
+     "(\u25a1\u25cap \u2228 (\u00acp \u2227 (\u22a4 \u2227 \u22a4)))"
+    ],
+    "result_counts": {
+     "COUNTEREXAMPLE": 2,
+     "GOOD": 2,
+     "PRUNED": 2
+    }
+   },
+   "EUCLIDEAN": {
+    "complete": false,
+    "good_axioms": [
+     "(\u25ca\u25a1p \u2192 (\u25a1p \u2227 \u25a1p))"
+    ],
+    "result_counts": {
+     "COUNTEREXAMPLE": 3,
+     "GOOD": 1,
+     "PRUNED": 1
+    }
+   },
+   "K45": {
+    "complete": false,
+    "good_axioms": [
+     "(\u25a1(p \u2192 \u22a5) \u2228 \u25a1\u25cap)"
+    ],
+    "result_counts": {
+     "COUNTEREXAMPLE": 3,
+     "GOOD": 1,
+     "PRUNED": 2
+    }
+   },
+   "D5": {
+    "complete": false,
+    "good_axioms": [
+     "(\u00ac\u25a1p \u2228 \u25ca\u25cap)",
+     "(\u25ca\u25a1p \u2192 (\u22a5 \u2228 \u25a1p))"
+    ],
+    "result_counts": {
+     "COUNTEREXAMPLE": 2,
+     "GOOD": 2,
+     "PRUNED": 1,
+     "UNSOUND": 1
+    }
+   }
+  }
+ },
+ "primary": {
+  "lost": [
+   "K45",
+   "KB5",
+   "M4",
+   "M5"
+  ],
+  "gained": [
+   "D4"
+  ],
+  "p_two_sided": 0.375,
+  "mechanism_check": false,
+  "verdict": "inconclusive",
+  "complete_control": 10,
+  "complete_treatment": 7
+ },
+ "complete_bound3": 10,
+ "rerun_control_differs": [
+  "EUCLIDEAN",
+  "D45"
+ ],
+ "rerun_treatment_differs": [
+  "DENSE",
+  "D4",
+  "D5"
+ ]
+}
