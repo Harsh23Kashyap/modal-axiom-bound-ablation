@@ -49,7 +49,8 @@ function render(data: StudyData): void {
   <header class="hero">
     <div class="hero-text">
       <p class="eyebrow">An independent study of an OOPSLA paper on synthesizing axioms for modal logics</p>
-      <h1>Does the synthesizer still prove its axioms complete when the model size bound drops from four to two?</h1>
+      <h1>Axiom completeness at smaller model bounds</h1>
+<details class="study-question"><summary>Read the full question</summary><p>Does the synthesizer still prove its axioms complete when the model size bound drops from four to two?</p></details>
       <h2>What the paper showed, at its default model size bound 4</h2>
       <p>The paper learns modal axioms for classes of frames, such as transitive or Euclidean frames, by testing candidate formulas on finite models up to a size bound. It then tries to prove, automatically, that the learned axioms are complete for the class. Its Table 2 reports most logics proven complete this way at bound 4.</p>
       <h2>Our result, bound 2 against bound 4, seed 0</h2>
